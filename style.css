@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Git Commands Research\n";
+    cout << "----------------------\n";
+
+    cout << "1. git init -> Start a new repository\n";
+    cout << "2. git clone -> Copy a remote repo to local\n";
+    cout << "3. git add -> Add files to staging area\n";
+    cout << "4. git commit -> Save changes with a message\n";
+    cout << "5. git status -> Show repo state\n";
+    cout << "6. git log -> Show commit history\n";
+    cout << "7. git branch -> Create/manage branches\n";
+    cout << "8. git checkout -> Switch between branches\n";
+    cout << "9. git merge -> Merge branches together\n";
+    cout << "10. git push -> Upload changes to remote\n";
+    cout << "11. git pull -> Download latest changes\n";
+
+    cout << "\nConclusion: Git helps teams work together and keep code safe.\n";
+    return 0;
+}
